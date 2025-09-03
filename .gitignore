@@ -1,0 +1,6 @@
+# User accounts and secrets: never commit
+users.json
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
